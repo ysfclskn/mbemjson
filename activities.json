@@ -1,0 +1,40 @@
+{
+    "activities": [
+        {
+            "id": "1",
+            "title": "Ramazan'ın Önemi",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1596627689688-66289d71c356?q=80&w=600&auto=format&fit=crop",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+            "id": "2",
+            "title": "Oruç Tutmanın Faydaları",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=600&auto=format&fit=crop",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+            "id": "3",
+            "title": "Teravih Namazı Nasıl Kılınır?",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1534445689230-66c5d6910793?q=80&w=600&auto=format&fit=crop",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+            "id": "4",
+            "title": "Kadir Gecesi",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1519817650390-64a93db51149?q=80&w=600&auto=format&fit=crop",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+            "id": "5",
+            "title": "Sadaka Vermek",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?q=80&w=600&auto=format&fit=crop",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+            "id": "6",
+            "title": "Bayram Hazırlıkları",
+            "thumbnailUrl": "https://images.unsplash.com/photo-1621854583151-68936fb52582?q=80&w=600&auto=format&fit=crop",
+            "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        }
+    ]
+}
